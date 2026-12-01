@@ -6,7 +6,7 @@ Liferay development
 Please refer to the documentation on Liferay Learn for information on how to
 download and use Blade CLI:
 
-https://learn.liferay.com/web/guest/w/dxp/liferay-development/tooling/blade-cli
+https://learn.liferay.com/w/dxp/development/tooling/blade-cli
 
 ## License
 
